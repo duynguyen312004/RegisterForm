@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.BaiTap2_RegisterForm" parent="Theme.AppCompat.Light.NoActionBar">
+
+        <item name="materialButtonStyle">@style/Widget.AppCompat.Button</item>
+
+        <item name="colorPrimary">@color/toolbar_background</item>
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+    </style>
+</resources>

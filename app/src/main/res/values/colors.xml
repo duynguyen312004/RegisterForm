@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="app_background">#FFFFFF</color>
+    <color name="toolbar_background">#212121</color>
+    <color name="edittext_bg">#EEEEEE</color>
+    <color name="button_bg">#D6D6D6</color>
+    <color name="text_color_primary">#212121</color>
+    <color name="text_color_hint">#757575</color>
+    <color name="error_border">#D32F2F</color>
+    <color name="error_background">#FFEBEE</color>
+</resources>
